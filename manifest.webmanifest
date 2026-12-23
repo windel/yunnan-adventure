@@ -1,0 +1,1 @@
+{"name": "Yunnan Adventure", "short_name": "Yunnan", "start_url": "./", "display": "standalone", "background_color": "#2b2566", "theme_color": "#2b2566", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}

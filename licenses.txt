@@ -1,0 +1,246 @@
+Hanzi Writer (MIT)
+The MIT License (MIT)
+
+Copyright (c) 2014 David Chanin
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
+Character stroke data: Make Me a Hanzi / hanzi-writer-data, derived from Arphic fonts. Subset of characters, unmodified shapes.
+ARPHIC PUBLIC LICENSE
+
+Copyright (C) 1999 Arphic Technology Co., Ltd.
+11Fl. No.168, Yung Chi Rd., Taipei, 110 Taiwan
+All rights reserved except as specified below.
+
+Everyone is permitted to copy and distribute verbatim copies of this license document, but changing it is forbidden.
+
+Preamble
+
+   The licenses for most software are designed to take away your freedom to share and change it. By contrast, the ARPHIC PUBLIC LICENSE specifically permits and encourages you to use this software, provided that you give the recipients all the rights that we gave you and make sure they can get the modifications of this software.
+
+Legal Terms
+
+0. Definitions:
+   Throughout this License, "Font" means the TrueType fonts "AR PL Mingti2L Big5", "AR PL KaitiM Big5" (BIG-5 character set) and "AR PL SungtiL GB", "AR PL KaitiM GB" (GB character set) which are originally distributed by Arphic, and the derivatives of those fonts created through any modification including modifying glyph, reordering glyph, converting format, changing font name, or adding/deleting some characters in/from glyph table.
+
+   "PL" means "Public License".
+
+   "Copyright Holder" means whoever is named in the copyright or copyrights for the Font.
+
+   "You" means the licensee, or person copying, redistributing or modifying the Font.
+
+   "Freely Available" means that you have the freedom to copy or modify the Font as well as redistribute copies of the Font under the same conditions you received, not price. If you wish, you can charge for this service.
+
+1. Copying & Distribution
+   You may copy and distribute verbatim copies of this Font in any medium, without restriction, provided that you retain this license file (ARPHICPL.TXT) unaltered in all copies.
+
+2. Modification
+   You may otherwise modify your copy of this Font in any way, including modifying glyph, reordering glyph, converting format, changing font name, or adding/deleting some characters in/from glyph table, and copy and distribute such modifications under the terms of Section 1 above, provided that the following conditions are met:
+
+   a) You must insert a prominent notice in each modified file stating how and when you changed that file.
+
+   b) You must make such modifications Freely Available as a whole to all third parties under the terms of this License, such as by offering access to copy the modifications from a designated place, or distributing the modifications on a medium customarily used for software interchange.
+
+   c) If the modified fonts normally reads commands interactively when run, you must cause it, when started running for such interactive use in the most ordinary way, to print or display an announcement including an appropriate copyright notice and a notice that there is no warranty (or else, saying that you provide a warranty) and that users may redistribute the Font under these conditions, and telling the user how to view a copy of this License.
+
+   These requirements apply to the modified work as a whole. If identifiable sections of that work are not derived from the Font, and can be reasonably considered independent and separate works in themselves, then this License and its terms, do not apply to those sections when you distribute them as separate works. Therefore, mere aggregation of another work not based on the Font with the Font on a volume of a storage or distribution medium does not bring the other work under the scope of this License.
+
+3. Condition Subsequent
+   You may not copy, modify, sublicense, or distribute the Font except as expressly provided under this License. Any attempt otherwise to copy, modify, sublicense or distribute the Font will automatically retroactively void your rights under this License. However, parties who have received copies or rights from you under this License will keep their licenses valid so long as such parties remain in full compliance.
+
+4. Acceptance
+   You are not required to accept this License, since you have not signed it. However, nothing else grants you permission to copy, modify, sublicense or distribute the Font. These actions are prohibited by law if you do not accept this License. Therefore, by copying, modifying, sublicensing or distributing the Font, you indicate your acceptance of this License and all its terms and conditions.
+
+5. Automatic Receipt
+   Each time you redistribute the Font, the recipient automatically receives a license from the original licensor to copy, distribute or modify the Font subject to these terms and conditions. You may not impose any further restrictions on the recipients' exercise of the rights granted herein. You are not responsible for enforcing compliance by third parties to this License. 
+
+6. Contradiction
+   If, as a consequence of a court judgment or allegation of patent infringement or for any other reason (not limited to patent issues), conditions are imposed on you (whether by court order, agreement or otherwise) that contradict the conditions of this License, they do not excuse you from the conditions of this License. If you cannot distribute so as to satisfy simultaneously your obligations under this License and any other pertinent obligations, then as a consequence you may not distribute the Font at all. For example, if a patent license would not permit royalty-free redistribution of the Font by all those who receive copies directly or indirectly through you, then the only way you could satisfy both it and this License would be to refrain entirely from distribution of the Font.
+
+   If any portion of this section is held invalid or unenforceable under any particular circumstance, the balance of the section is intended to apply and the section as a whole is intended to apply in other circumstances. 
+
+7. NO WARRANTY
+   BECAUSE THE FONT IS LICENSED FREE OF CHARGE, THERE IS NO WARRANTY FOR THE FONT, TO THE EXTENT PERMITTED BY APPLICABLE LAW. EXCEPT WHEN OTHERWISE STATED IN WRITING THE COPYRIGHT HOLDERS OR OTHER PARTIES PROVIDE THE FONT "AS IS" WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE. THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE FONT IS WITH YOU. SHOULD THE FONT PROVE DEFECTIVE, YOU ASSUME THE COST OF ALL NECESSARY SERVICING, REPAIR OR CORRECTION.
+
+8. DAMAGES WAIVER
+   UNLESS REQUIRED BY APPLICABLE LAW OR AGREED TO IN WRITING, IN NO EVENT WILL ANY COPYRIGHTT HOLDERS, OR OTHER PARTIES WHO MAY COPY, MODIFY OR REDISTRIBUTE THE FONT AS PERMITTED ABOVE, BE LIABLE TO YOU FOR ANY DIRECT, INDIRECT, CONSEQUENTIAL, INCIDENTAL, SPECIAL OR EXEMPLARY DAMAGES ARISING OUT OF THE USE OR INABILITY TO USE THE FONT (INCLUDING BUT NOT LIMITED TO PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA OR PROFITS; OR BUSINESS INTERRUPTION), EVEN IF SUCH HOLDERS OR OTHER PARTIES HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+Fonts: Ma Shan Zheng and Press Start 2P, SIL Open Font License 1.1, https://openfontlicense.org
+
+
+Speech model: sherpa-onnx-kws-zipformer-wenetspeech-3.3M (k2-fsa / icefall), Apache License 2.0, https://www.apache.org/licenses/LICENSE-2.0
+ONNX Runtime Web, Copyright (c) Microsoft Corporation, MIT License (same terms as above).
+
+PeerJS (c) 2015 Michelle Bu and Eric Zhang, MIT License (same terms as above).
+
+
+Photos on the word cards (Wikimedia Commons, cropped and resized). Word, file, author, licence:
+一起: Urbeach-high-park-splashpad.jpg by Glogger at English Wikipedia, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Urbeach-high-park-splashpad.jpg
+上: M_Rainier.jpg by Troymason, CC BY 2.0, https://commons.wikimedia.org/wiki/File:M_Rainier.jpg
+下: A_girl_sliding_in_Valparaiso,_Chile.jpg by Havardtl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:A_girl_sliding_in_Valparaiso%2C_Chile.jpg
+东西: EatonsShoppingBag1997.JPG by Skeezix1000, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:EatonsShoppingBag1997.JPG
+中午: Thomas_Cole's_"The_Picnic",_Brooklyn_Museum_IMG_3787.JPG by Thomas Cole, Public domain, https://commons.wikimedia.org/wiki/File:Thomas_Cole%27s_%22The_Picnic%22%2C_Brooklyn_Museum_IMG_3787.JPG
+书包: Satchel_and_laptop.jpg by @photosbyphab, CC0, https://commons.wikimedia.org/wiki/File:Satchel_and_laptop.jpg
+买单: US-BEP-Receipt_for_currency_(23_July_1915).jpg by National Museum of American History, Public domain, https://commons.wikimedia.org/wiki/File:US-BEP-Receipt_for_currency_%2823_July_1915%29.jpg
+云: GoldenMedows.jpg by PiccoloNamek, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:GoldenMedows.jpg
+休息: Hammock11.jpg by Wikipediuh, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Hammock11.jpg
+光: Crepuscular_rays_in_ggp_2.jpg by Brocken Inaglory, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Crepuscular_rays_in_ggp_2.jpg
+公园: Halleyparknovember_b_(cropped).jpg by File:Halleyparknovember.jpg: Celco85 derivative work: Georgfotoart, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Halleyparknovember_b_%28cropped%29.jpg
+再见: Waving_RCMP_(7612733982)_(cropped).jpg by Kurt Bauschardt from Edmonton, Canada, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Waving_RCMP_%287612733982%29_%28cropped%29.jpg
+冷: Ice_formations_2.jpg by W.carter, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ice_formations_2.jpg
+出租车: TAXI.jpg by Petar Milošević, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:TAXI.jpg
+刀: Cucina_012.jpg by Kagor, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Cucina_012.jpg
+剑: Sword_with_Scabbard_MET_DP119025_brightened_2x3.jpg by unknown, CC0, https://commons.wikimedia.org/wiki/File:Sword_with_Scabbard_MET_DP119025_brightened_2x3.jpg
+加油，加油！: Penn_cheerleaders_formation.jpg by Kenneth C. Zirkel, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Penn_cheerleaders_formation.jpg
+勇敢: 020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg by Giles Laurent, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg
+厕所: Toilet_photo.jpg by Amin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Toilet_photo.jpg
+古城: 大理古城_-_航拍_-_2024-10-13_02.jpg by 瑞丽江的河水, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E7%90%86%E5%8F%A4%E5%9F%8E_-_%E8%88%AA%E6%8B%8D_-_2024-10-13_02.jpg
+台阶: At_Victoria_and_Albert_Museum_2025_018.jpg by Photograph by Mike Peel (www.mikepeel.net)., CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:At_Victoria_and_Albert_Museum_2025_018.jpg
+吃饭: Collage_Chinese_Cuisine_by_User-EME.png by El Mono Español, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Collage_Chinese_Cuisine_by_User-EME.png
+同学: Elementary_classroom_in_Alaska.jpg by Liz, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Elementary_classroom_in_Alaska.jpg
+听、耳朵: Human_right_ear_(cropped).jpg by Genusfotografen (Tomas Gunnarsson) / Wikimedia Sverige, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Human_right_ear_%28cropped%29.jpg
+哥哥: Me_and_my_other_brother.jpg by Fidelis Manyange aka manfidza, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Me_and_my_other_brother.jpg
+唱歌: Engelbrektskyrkan_högmässa_Alla_själars_dag_2026_körframträdande.jpg by Atleett, CC0, https://commons.wikimedia.org/wiki/File:Engelbrektskyrkan_h%C3%B6gm%C3%A4ssa_Alla_sj%C3%A4lars_dag_2026_k%C3%B6rframtr%C3%A4dande.jpg
+喝水: Multi-use_water_bottle.JPG by Amraepowell, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Multi-use_water_bottle.JPG
+回家: United_A320_N405UA_at_BOS_(33787222465).jpg by G B_NZ, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:United_A320_N405UA_at_BOS_%2833787222465%29.jpg
+国王: Saint_Edward's_Crown.jpg by Firebrace, Public domain, https://commons.wikimedia.org/wiki/File:Saint_Edward%27s_Crown.jpg
+地图: World_Map_1689.JPG by Gerard van Schagen, Public domain, https://commons.wikimedia.org/wiki/File:World_Map_1689.JPG
+塔: Three_Pagodas_of_the_Chongsheng_Temple.jpg by Jackiejackie123123, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Three_Pagodas_of_the_Chongsheng_Temple.jpg
+多少钱: Banknotes_YuanRPC.png by Baderneiro, CC0, https://commons.wikimedia.org/wiki/File:Banknotes_YuanRPC.png
+大: Whitewater_-_'triple_step'_on_the_river_Guil_in_French_Alps.jpg by unknown, Public domain, https://commons.wikimedia.org/wiki/File:Whitewater_-_%27triple_step%27_on_the_river_Guil_in_French_Alps.jpg
+大山: Yulong_xue_shan.jpg by Evilbish, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Yulong_xue_shan.jpg
+大树: Usamljeni_jasen_-_panoramio_(cropped).jpg by menergo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Usamljeni_jasen_-_panoramio_%28cropped%29.jpg
+大门: Tangyue_Village,_2021-09-26_13.jpg by Siyuwj, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tangyue_Village%2C_2021-09-26_13.jpg
+天: Cumulus_clouds_panorama.jpg by Fir0002, GFDL 1.2, https://commons.wikimedia.org/wiki/File:Cumulus_clouds_panorama.jpg
+太阳: Spring_Lake,_New_Jersey_Beach_at_Sunrise.jpg by Nick Harris, CC BY 2.5, https://commons.wikimedia.org/wiki/File:Spring_Lake%2C_New_Jersey_Beach_at_Sunrise.jpg
+好吃: 台灣南投草屯水餃Nantou,_Taiwan_Caotun_dumplings.jpg by Yeepunchmen, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E7%81%A3%E5%8D%97%E6%8A%95%E8%8D%89%E5%B1%AF%E6%B0%B4%E9%A4%83Nantou%2C_Taiwan_Caotun_dumplings.jpg
+好玩: Argos_playground.jpg by NikosLikomitros, CC0, https://commons.wikimedia.org/wiki/File:Argos_playground.jpg
+好看: Lugu_Lake_from_Lige_Observation_Deck_(20230930180236).jpg by N509FZ, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lugu_Lake_from_Lige_Observation_Deck_%2820230930180236%29.jpg
+家: Katsura_Imperial_Villa_in_Spring.jpg by John Chang, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Katsura_Imperial_Villa_in_Spring.jpg
+寺庙: 松赞林寺_-_全景_-_2025-05-07_09_(cropped).jpg by 瑞丽江的河水, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%E6%9D%BE%E8%B5%9E%E6%9E%97%E5%AF%BA_-_%E5%85%A8%E6%99%AF_-_2025-05-07_09_%28cropped%29.jpg
+小心: -01_Museo_Nazionale_dell'Automobile_di_Torino_segnali_stradali.jpg by Pava, CC BY-SA 3.0 it, https://commons.wikimedia.org/wiki/File:-01_Museo_Nazionale_dell%27Automobile_di_Torino_segnali_stradali.jpg
+小桥: Nahulingo_footbridge.jpg by Bridges to Prosperity, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Nahulingo_footbridge.jpg
+小河: Цврцка_2_PPRP001.jpg by Svjetlopis, Vladimir Tadic, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%D0%A6%D0%B2%D1%80%D1%86%D0%BA%D0%B0_2_PPRP001.jpg
+小狗: Golde33443.jpg by Golden Trvs Gol twister, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Golde33443.jpg
+小猫: Juvenile_Ragdoll.jpg by Leijurv, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Juvenile_Ragdoll.jpg
+小草: The_Lawn_UVa_2007.jpg by Berglund from Richardson, Texas, USA, CC BY 2.0, https://commons.wikimedia.org/wiki/File:The_Lawn_UVa_2007.jpg
+小虫: Coccinella-septempunctata-15-fws.jpg by Francisco Welter-Schultes, CC0, https://commons.wikimedia.org/wiki/File:Coccinella-septempunctata-15-fws.jpg
+小鸭: Bucephala-albeola-010.jpg by Mdf, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Bucephala-albeola-010.jpg
+山: 梅里雪山_-_核心山峰全景_-_2025-05-10_IMG_3463.jpg by 瑞丽江的河水, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1_-_%E6%A0%B8%E5%BF%83%E5%B1%B1%E5%B3%B0%E5%85%A8%E6%99%AF_-_2025-05-10_IMG_3463.jpg
+山羊: Hausziege_04.jpg by Kuebi = Armin Kübelbeck, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Hausziege_04.jpg
+峡谷: 虎跳峡.JPG by Gisling, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:%E8%99%8E%E8%B7%B3%E5%B3%A1.JPG
+帽子: Chapeaux_en_peau_de_castor.jpg by Londres, E. Stanford, Public domain, https://commons.wikimedia.org/wiki/File:Chapeaux_en_peau_de_castor.jpg
+开心: Laughing_boy_at_golden_hour.jpg by Basile Morin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Laughing_boy_at_golden_hour.jpg
+弟弟: Curiosità_di_bambino.jpg by Rosapicci, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Curiosit%C3%A0_di_bambino.jpg
+快: Male_cheetah_facing_left_in_South_Africa.jpg by AfricanConservation, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Male_cheetah_facing_left_in_South_Africa.jpg
+慢: A._gigantea_Aldabra_Giant_Tortoise.jpg by Childzy at en.wikipedia, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:A._gigantea_Aldabra_Giant_Tortoise.jpg
+我要喝茶！、茶: Longjing_tea_steeping_in_gaiwan.jpg by Difference engine, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Longjing_tea_steeping_in_gaiwan.jpg
+我要排骨！: Spareribs_20160506_182617113.jpg by Edo de Roo, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Spareribs_20160506_182617113.jpg
+我要米线！、米线: Crossing_the_Bridge_Rice_Noodles_full_ingredients_in_Mengzi_(20200126132053).jpg by N509FZ, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Crossing_the_Bridge_Rice_Noodles_full_ingredients_in_Mengzi_%2820200126132053%29.jpg
+我要粑粑！: Shaobing5.jpg by C C, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Shaobing5.jpg
+房间: Berlin_Villa_Borsig_Tegel_asv2019-08_img09.jpg by A.Savin, FAL, https://commons.wikimedia.org/wiki/File:Berlin_Villa_Borsig_Tegel_asv2019-08_img09.jpg
+手套: Centre_de_Documentació_Museu_Tèxtil_de_Terrassa-_Reserves-_Teixits-_Guants002.JPG by Kippelboy, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Centre_de_Documentaci%C3%B3_Museu_T%C3%A8xtil_de_Terrassa-_Reserves-_Teixits-_Guants002.JPG
+找: Mag_glass_request.jpg by WolfenSilva, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Mag_glass_request.jpg
+早上: Morning,_just_after_sunrise,_Namibia.jpg by Olga Ernst, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Morning%2C_just_after_sunrise%2C_Namibia.jpg
+早餐: Youtiao.jpg by Popo le Chien, CC0, https://commons.wikimedia.org/wiki/File:Youtiao.jpg
+星星: ESO-VLT-Laser-phot-33a-07.jpg by ESO/Y. Beletsky, CC BY 4.0, https://commons.wikimedia.org/wiki/File:ESO-VLT-Laser-phot-33a-07.jpg
+春天: Sakura_and_Moss_Pink_-_桜(さくら)と芝桜(しばざくら).jpg by TANAKA Juuyoh (田中十洋), CC BY 2.0, https://commons.wikimedia.org/wiki/File:Sakura_and_Moss_Pink_-_%E6%A1%9C%28%E3%81%95%E3%81%8F%E3%82%89%29%E3%81%A8%E8%8A%9D%E6%A1%9C%28%E3%81%97%E3%81%B0%E3%81%96%E3%81%8F%E3%82%89%29.jpg
+晚上: Luna_di_Sangue_sull'orizzonte.jpg by Giacomo Cimino, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Luna_di_Sangue_sull%27orizzonte.jpg
+晚饭: Hot_Pot.jpg by Praneeth Thalla, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Hot_Pot.jpg
+月亮: FullMoon2020.jpg by Achituv, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:FullMoon2020.jpg
+朋友: Best_friends_(1934),_by_Romualdo_Locatelli.jpg by Romualdo Locatelli, Public domain, https://commons.wikimedia.org/wiki/File:Best_friends_%281934%29%2C_by_Romualdo_Locatelli.jpg
+机场: Façade_of_Kunming_Changshui_International_Airport_(20180213180341).jpg by N509FZ, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_of_Kunming_Changshui_International_Airport_%2820180213180341%29.jpg
+桥: Zhaozhou_Bridge.jpg by English Wikipedia user Zhao 1974, Public domain, https://commons.wikimedia.org/wiki/File:Zhaozhou_Bridge.jpg
+毛衣: Christmas_Sweater.jpg by TheUglySweaterShop.com (colour changed), CC BY 2.0, https://commons.wikimedia.org/wiki/File:Christmas_Sweater.jpg
+水: Clean_water_for_a_village_in_West_Lombok_(10686572086).jpg by Josh Estey/AusAID, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Clean_water_for_a_village_in_West_Lombok_%2810686572086%29.jpg
+水果: Fruit_Platter-_Seasonal_Fruits.jpg by روتانا, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Fruit_Platter-_Seasonal_Fruits.jpg
+水牛: Water_buffalo_at_Rinca.jpg by Alexander Vasenin, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Water_buffalo_at_Rinca.jpg
+水车: Lijiang_Yunnan_Old-town-02.jpg by CEphoto, Uwe Aranas, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Lijiang_Yunnan_Old-town-02.jpg
+河: Dusk_on_the_Yangtze_River.jpg by Andrew Hitchcock, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Dusk_on_the_Yangtze_River.jpg
+洗手间: FloralRestroomMosaic.JPG by Kencf0618, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:FloralRestroomMosaic.JPG
+海鸥: Chroicocephalus_ridibundus_(summer).jpg by Hans Hillewaert, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Chroicocephalus_ridibundus_%28summer%29.jpg
+湖: 正大河与金家河交汇入滇池口远眺西山_-_panoramio_(2).jpg by glxcn, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:%E6%AD%A3%E5%A4%A7%E6%B2%B3%E4%B8%8E%E9%87%91%E5%AE%B6%E6%B2%B3%E4%BA%A4%E6%B1%87%E5%85%A5%E6%BB%87%E6%B1%A0%E5%8F%A3%E8%BF%9C%E7%9C%BA%E8%A5%BF%E5%B1%B1_-_panoramio_%282%29.jpg
+瀑布: Cascada_Dynjandi,_Vestfirðir,_Islandia,_2014-08-14,_DD_136-138_HDR.JPG by Diego Delso, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cascada_Dynjandi%2C_Vestfir%C3%B0ir%2C_Islandia%2C_2014-08-14%2C_DD_136-138_HDR.JPG
+火车: Поезд_на_фоне_горы_Шатрище._Воронежская_область.jpg by Алексей Задонский, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%B5%D0%B7%D0%B4_%D0%BD%D0%B0_%D1%84%D0%BE%D0%BD%D0%B5_%D0%B3%D0%BE%D1%80%D1%8B_%D0%A8%D0%B0%D1%82%D1%80%D0%B8%D1%89%D0%B5._%D0%92%D0%BE%D1%80%D0%BE%D0%BD%D0%B5%D0%B6%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C.jpg
+灯: CNW_brakeman's_kerosene_lantern.JPG by unknown, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:CNW_brakeman%27s_kerosene_lantern.JPG
+灯笼: Red_paper_lanterns,_Shanghai,_2012.jpg by Thierry from Gif-sur-Yvette, France, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Red_paper_lanterns%2C_Shanghai%2C_2012.jpg
+热水: Bernadotte_Wasserkessel.jpg by Holger Ellgaard, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Bernadotte_Wasserkessel.jpg
+照片: Picture_of_Polaroid_image.jpg by 420 xXx.MinecraftGamer.xXx 69, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Picture_of_Polaroid_image.jpg
+照相: LEI0440_Leica_IIIf_chrom_-_Sn._580566_1951-52-M39_Blitzsynchron_front_view-6531_hf-.jpg by Kameraprojekt Graz 2015, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:LEI0440_Leica_IIIf_chrom_-_Sn._580566_1951-52-M39_Blitzsynchron_front_view-6531_hf-.jpg
+牛: Sarlyk_Yak2.jpg by Alexandr frolov, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sarlyk_Yak2.jpg
+牛奶: Glass_of_Milk_(33657535532).jpg by NIAID, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Glass_of_Milk_%2833657535532%29.jpg
+画: Nine-Dragons1.jpg by Chen Rong, Public domain, https://commons.wikimedia.org/wiki/File:Nine-Dragons1.jpg
+白: Camargue_Horse_(26645657776,_cropped).jpg by Bernard DUPONT, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Camargue_Horse_%2826645657776%2C_cropped%29.jpg
+白云: Cumulus_pileus.jpg by User:Dhaluza, CC BY 2.5, https://commons.wikimedia.org/wiki/File:Cumulus_pileus.jpg
+白族: Yunnan,_Bai.jpg by Rod Waddington from Kergunyah, Australia, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Yunnan%2C_Bai.jpg
+白马: DominantWhiteHorsesD.jpg by Haase B, Brooks SA, Schlumbaum A, Azor PJ, Bailey E, et al., CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:DominantWhiteHorsesD.jpg
+看书: PeterRabbit3.jpg by Beatrix Potter, Public domain, https://commons.wikimedia.org/wiki/File:PeterRabbit3.jpg
+石头: Pebble_Dash_(15366562092).jpg by wardyboy400, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Pebble_Dash_%2815366562092%29.jpg
+石林: Shilin,_Yunnan_24740.jpg by xiquinhosilva, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Shilin%2C_Yunnan_24740.jpg
+礼物: Prezenty_EXP_096_(ubt).JPG by Tomasz Sienicki [user: tsca, mail: tomasz.sienicki at gmail.com], CC BY 4.0, https://commons.wikimedia.org/wiki/File:Prezenty_EXP_096_%28ubt%29.JPG
+竹子: Bamboo_forest.jpg by Kamakura, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Bamboo_forest.jpg
+筷子: Many-chopsticks.jpg by FiveRings at English Wikipedia, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Many-chopsticks.jpg
+米饭: Meshi_001.jpg by Ocdp, CC0, https://commons.wikimedia.org/wiki/File:Meshi_001.jpg
+红: 頂泰山巖001門神.jpg by Taiwankengo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:%E9%A0%82%E6%B3%B0%E5%B1%B1%E5%B7%96001%E9%96%80%E7%A5%9E.jpg
+纸: Various_products_made_from_paper.JPG by Meganbeckett27, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Various_products_made_from_paper.JPG
+缆车: Expo2000_seilbahn1.jpg by JuergenG, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Expo2000_seilbahn1.jpg
+羊、草: Flock_of_sheep.jpg by Keith Weller, Public domain, https://commons.wikimedia.org/wiki/File:Flock_of_sheep.jpg
+老虎: Bengal_tiger_(Panthera_tigris_tigris)_female_3_crop.jpg by Charles J. Sharp, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bengal_tiger_%28Panthera_tigris_tigris%29_female_3_crop.jpg
+背包: Rucksack1.jpg by de:Benutzer:sjr, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Rucksack1.jpg
+自行车: Left_side_of_Flying_Pigeon.jpg by 齐健 from Peking, People's Republic of China, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Left_side_of_Flying_Pigeon.jpg
+船: YangtzeSampan.jpg by The original uploader was Leonard G. at English Wikipedia., CC SA 1.0, https://commons.wikimedia.org/wiki/File:YangtzeSampan.jpg
+花: Camellia_japonica_'Pink_Perfection'.jpg by User:Fir0002, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Camellia_japonica_%27Pink_Perfection%27.jpg
+花朵: Papaver_rhoeas_Lincolnshire_2026.jpg by Kieran Roy Powell, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Papaver_rhoeas_Lincolnshire_2026.jpg
+草地: Blumenwiese_bei_Obermaiselstein05.jpg by Nikater, Public domain, https://commons.wikimedia.org/wiki/File:Blumenwiese_bei_Obermaiselstein05.jpg
+菜单: Menu_of_Fatto_a_Mano_Pizzeria,_North_Laine_(desserts).jpg by Andy Li, CC0, https://commons.wikimedia.org/wiki/File:Menu_of_Fatto_a_Mano_Pizzeria%2C_North_Laine_%28desserts%29.jpg
+蓝: Earth-in-true-color-himawari-09.jpg by NOAA-JMA, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Earth-in-true-color-himawari-09.jpg
+蘑菇: Sparrige_Schüppling_(Pholiota_squarrosa).jpg by Holger Krisp, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Sparrige_Sch%C3%BCppling_%28Pholiota_squarrosa%29.jpg
+蛇: Trimeresurus_sabahi_fucatus,_Banded_pit_viper_-_Takua_Pa_District,_Phang-nga_Province_(46710893582).jpg by Rushenb, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Trimeresurus_sabahi_fucatus%2C_Banded_pit_viper_-_Takua_Pa_District%2C_Phang-nga_Province_%2846710893582%29.jpg
+蝴蝶: Fesoj_-_Papilio_machaon_(by).jpg by fesoj, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Fesoj_-_Papilio_machaon_%28by%29.jpg
+衣服: Woman_in_a_V-Neck_T-Shirt.jpg by Spreadshirt, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Woman_in_a_V-Neck_T-Shirt.jpg
+西瓜: Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg by Fred Hsu (Wikipedia:User:Fred Hsu on en.wikipedia), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg
+谢谢: Thank_You_-_3768979925.jpg by Nate Grigg, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Thank_You_-_3768979925.jpg
+走路: Hiking_to_the_Ice_Lakes._San_Juan_National_Forest,_Colorado.jpg by Paxson Woelber, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Hiking_to_the_Ice_Lakes._San_Juan_National_Forest%2C_Colorado.jpg
+路: Trail_between_two_fields_(Slovenia,_Selo_pri_Mirni).jpg by unknown, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Trail_between_two_fields_%28Slovenia%2C_Selo_pri_Mirni%29.jpg
+跳: P.t.altaica_Tomak_Male.jpg by Appaloosa, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:P.t.altaica_Tomak_Male.jpg
+跳舞: Two_dancers.jpg by Barry Goyette from San Luis Obispo, USA, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Two_dancers.jpg
+迷路: Longleat-maze.jpg by Niki Odolphie from Frome, England, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Longleat-maze.jpg
+酒店: Livorno_-_Hotel_Palazzo_-_2025-09-29_20-09-38_001.jpg by Terragio67, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Livorno_-_Hotel_Palazzo_-_2025-09-29_20-09-38_001.jpg
+酥油茶: Tibetan_butter_tea.jpg by Yosomono, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Tibetan_butter_tea.jpg
+金: Dagat-Geli.jpg by Artur Baboev, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Dagat-Geli.jpg
+门: Entrance_to_Jietai_Temple_(20150117133227).JPG by N509FZ, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Entrance_to_Jietai_Temple_%2820150117133227%29.JPG
+门票: Ticket_(unseparated)_Kurkino-Berchtesgaden.JPG by Andreas -horn- Hornig, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Ticket_%28unseparated%29_Kurkino-Berchtesgaden.JPG
+阿诗玛: Market_Woman,Yi_Minority_(44388070941).jpg by Rod Waddington from Kergunyah, Australia, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Market_Woman%2CYi_Minority_%2844388070941%29.jpg
+雨: Hard_rain_on_a_roof.jpg by W.carter, CC0, https://commons.wikimedia.org/wiki/File:Hard_rain_on_a_roof.jpg
+雪: Snow_Scene_at_Shipka_Pass_1.JPG by Psy guy, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Snow_Scene_at_Shipka_Pass_1.JPG
+雪人: Snowman_in_Indiana_2014.jpg by GutMaze, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Snowman_in_Indiana_2014.jpg
+雪花: Snowflake_(lumehelves).jpg by Janek Lass, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Snowflake_%28lumehelves%29.jpg
+青蛙: Red-eyed_Leaf_Frog_(49661076226).jpg by Charlie Jackson, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Red-eyed_Leaf_Frog_%2849661076226%29.jpg
+面包: Korb_mit_Brötchen.JPG by 3268zauber, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Korb_mit_Br%C3%B6tchen.JPG
+风: Freiburg_im_Breisgau_-_Flugplatz_-_Windsack.jpg by Taxiarchos228, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Freiburg_im_Breisgau_-_Flugplatz_-_Windsack.jpg
+餐厅: Barbieri_-_ViaSophia25668.jpg by Mcg2132, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Barbieri_-_ViaSophia25668.jpg
+马: Nokota_Horses_cropped.jpg by Nokota_Horses.jpg: François Marchal derivative work: Dana boomer (talk), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Nokota_Horses_cropped.jpg
+高: The_Snow_Slope_of_Haba_Mountain.JPG by Zhangmoon618, Public domain, https://commons.wikimedia.org/wiki/File:The_Snow_Slope_of_Haba_Mountain.JPG
+高兴: Little_kid_smiling..jpg by מכוניתטלר123, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Little_kid_smiling..jpg
+鱼: West_Lake_Fish_in_Vinegar_Gravy_Feb_2026.jpg by Vesekskiy, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:West_Lake_Fish_in_Vinegar_Gravy_Feb_2026.jpg
+鸟: Tree_Sparrow_August_2007_Osaka_Japan.jpg by Laitche, Public domain, https://commons.wikimedia.org/wiki/File:Tree_Sparrow_August_2007_Osaka_Japan.jpg
+鸡: Male_and_female_chicken_sitting_together.jpg by Andrei Niemimäki from Turku, Finland, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Male_and_female_chicken_sitting_together.jpg
+黑: Black_Dragon_黑龙潭_(5496141333).jpg by Miltos Gikas from Lutsa, Attiki, Greece, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Black_Dragon_%E9%BB%91%E9%BE%99%E6%BD%AD_%285496141333%29.jpg
+龙: Azure_Dragon.jpg by 沃德利成書畫院, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Azure_Dragon.jpg
+妈妈: family photo. 左、右: signs drawn for the game.
