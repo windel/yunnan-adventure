@@ -1,4 +1,4 @@
-const V="074660e935",C="yunnan-"+V,F=["./","voice.json?v="+V,"manifest.webmanifest","icon.png","licenses.txt","peerjs.min.js","asr/ort.wasm.min.js","asr/ort-wasm-simd.wasm","asr/encoder.onnx","asr/decoder.onnx","asr/joiner.onnx"];
+const V="79d5d98bc4",C="yunnan-"+V,F=["./","voice.json?v="+V,"manifest.webmanifest","icon.png","licenses.txt","peerjs.min.js","asr/ort.wasm.min.js","asr/ort-wasm-simd.wasm","asr/encoder.onnx","asr/decoder.onnx","asr/joiner.onnx"];
 let up=false;const ok=new Set();
 self.addEventListener("install",e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F.map(u=>new Request(u,{cache:"no-cache"})))).then(()=>self.skipWaiting())));
 // a newer game replaces an older one by itself: pages that know how wait for the title screen, older pages are reloaded
